@@ -1,0 +1,48 @@
+DIGITAL GARDEN
+==============
+
+[20260326]
+A [guide](https://www.patreon.com/posts/guide-to-turn-ai-153388398) to turn AI into a Tutor - to use in the AI services
+
+
+[20260325]
+Use [pipelines](https://machinelearningmastery.com/the-power-of-pipelines/) for ML workflows
+
+[Hands-on scientific computing](https://handsonscicomp.readthedocs.io/en/latest/) is equally important with theory and applied AI
+
+A [mind mapping](https://unixdigest.com/tutorials/poor-mans-mind-mapping-tool-with-just-the-terminal.html) tool in the terminal
+
+A [BJJ conditioning](https://www.strongfirst.com/strength-and-conditioning-for-bjj-fighters/) routine
+
+A useful MIT playlist for [building LLMs from scratch](https://www.youtube.com/playlist?list=PLoROMvodv4rOY23Y0BoGoBGgQ1zmU_MT_)
+
+[What happens when you execute a command in the shell?](https://medium.com/@SergioPietri/behind-the-scenes-what-happens-when-you-execute-a-command-in-the-shell-9fef53832f6a)
+
+[This](https://github.com/akgitrepos/explain-my-curl) could be used as inspiration for UI/UX explainability dashboards
+			--could also be grouped with similar as explainers inspiration
+
+
+[20260407]
+VTK + trame + Jupyter = [magic](https://www.kitware.com/vtk-trame-jupyter-magic/)
+
+
+[20260416]
+An interactive [site](https://www.btselem.org/publications/202507_our_genocide) about Israel's genocide
+
+
+[20260417]
+[Bash Screensavers](https://github.com/attogram/bash-screensavers), a collection of screensavers written entirely in bash
+Multi-Modal Explainability for Medical Imaging with Captum - [RISE tutorial](https://tutorial.rise-miccai.org/multi-modal-xai-tutorial/)
+
+[20260430]
+Build an LLM with JAX [tutorial](https://learn.deeplearning.ai/courses/build-and-train-an-llm-with-jax/lesson/gy364z/introduction?_hsmi=406913399)
+[Python array API support in scikit-learn for GPU acceleration and TabICLv2](https://app.livestorm.co/probabl/webinar-array-api-sklearn-and-gpu-tabiclv2/live?s=b0c1067e-016b-4f17-bee6-9ff49dfca063#/)
+
+[20260602]
+Gregory Mingrad - [French photographer website](https://gregorymignard.com)
+Jeremy Janin - [French photographer website](https://jeremyjanin.com)
+
+[20260604]
+Private EU-based Kagi-alternative search [engine](https://uruky.com/?il=en)
+Hister - build your own search [engine](https://demo.hister.org/)
+Replaced - interesting [PC game](https://store.steampowered.com/app/1663850/REPLACED/)
